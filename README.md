@@ -38,7 +38,7 @@ I usually work with C# and Python, but sometimes I use C++ or Java.
 
 [SysCall BBS](https://github.com/KawaiiFiveO/syscall-bbs) - a modloader for Last Call BBS
 
-[Yomiel](https://github.com/KawaiiFiveO/yomiel) - a Z-machine interpreter and story player
+[DriftPhysicsV](https://github.com/KawaiiFiveO/GTAV-Mods) - driving physics overhaul for GTA V
 
 ### Games I enjoy
 
