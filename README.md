@@ -20,6 +20,7 @@ I usually work with C# and Python, but sometimes I use C++ or Java.
 - The Sekimeiya: Spun Glass
 - H2Overdrive
 - Last Call BBS
+- Grand Theft Auto V
 
 ### My projects
 
@@ -41,6 +42,7 @@ I usually work with C# and Python, but sometimes I use C++ or Java.
 
 ### Games I enjoy
 
+- Grand Theft Auto V
 - Crimson Desert
 - Suzerain
 - Granblue Fantasy: Relink
